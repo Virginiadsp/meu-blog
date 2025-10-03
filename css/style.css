@@ -1,0 +1,200 @@
+/*Geral*/
+
+body {
+    text-align: center;
+    margin: 0;
+    background-color: rgb(240, 235, 239);
+    display: flex;
+}
+
+/*Header*/
+
+header {
+    background-color: #e1d5e6;
+    padding: 30px;
+    margin: -20px;
+    padding-top: 80px;
+    padding-bottom: 20rem;
+    padding-right: 0.6rem;
+}
+
+a {
+    text-decoration: none;
+    background-color: rgb(180, 212, 212);
+    padding: 5px;
+    width: 200px;
+    border-radius: 3px;
+}
+
+a:hover {
+    color: rgb(247, 0, 95);
+    background-color: rgb(231, 151, 140);
+}
+
+a.selecionado {
+    color: rgb(247, 0, 95);
+    background-color: rgb(217, 140, 231);
+}
+
+h3 {
+    font-size: 22px;
+    margin-top: -5px;
+    /* sobe o título */
+    margin-bottom: 5px;
+    font-family: 'Dancing Script', cursive;
+}
+
+header p {
+    font-size: 15px;
+    padding: 10px;
+    margin-top: -10px;
+    margin-bottom: 5px;
+    width: 200px;
+    padding: 10px;
+    font-style: italic;
+}
+
+header img {
+    border-radius: 50%;
+    width: 180px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+}
+
+li {
+    padding: 6px;
+}
+
+ul a {
+    border-radius: 50%;
+}
+
+/*Imagens*/
+
+.fotos img {
+    text-align: center;
+    width: 22%;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    padding-top: 20px;
+}
+
+/*Textos*/
+
+#container {
+    padding-top: 10px;
+    padding-left: 20px;
+    width: 1300px;
+    height: 1000px;
+    display: grid;
+    grid-template-columns: 400px 400px 400px;
+    grid-template-rows: 325px 325px 325px;
+    row-gap: 10px;
+    grid-template-areas:
+        'post1 post2 post3'
+        'post4 post5 post6'
+        'post7 post8 post9'
+    ;
+    margin: 0 auto;
+    justify-content: space-evenly;
+    box-shadow: (0, 0, 0.356 black);
+}
+
+.post1 {
+    grid-area: post1;
+}
+
+.post2 {
+    grid-area: post2;
+}
+
+.post3 {
+    grid-area: post3;
+}
+
+.post4 {
+    grid-area: post4;
+}
+
+.post5 {
+    grid-area: post5;
+}
+
+.post6 {
+    grid-area: post6;
+}
+
+.post7 {
+    grid-area: post7;
+}
+
+.post8 {
+    grid-area: post8;
+}
+
+.post9 {
+    grid-area: post9;
+}
+
+article {
+    border-radius: 10px;
+    background: linear-gradient(135deg, #c1a2cb, rgb(181, 242, 222));
+    padding: 40px;
+}
+
+article:hover {
+    transform: scale(0.9);
+}
+
+a.leia {
+    width: 100px;
+    display: inline-block;
+    background-color: pink;
+    color: #fff;
+    padding: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    margin-top: 5px;
+}
+
+.container-post {
+    border: 2px black;
+    width: 1100px;
+    margin: 0 auto;
+}
+
+.container-post h1 {
+    text-align: justify;
+    padding-left: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+.container-post p {
+    text-align: justify;
+    font-style: italic;
+}
+
+/*Vídeos*/
+
+#midia {
+    margin: 0 auto;
+    margin-top: 15px;
+    margin-bottom: 100px;
+}
+
+.player {
+    margin: 10px;
+    margin-bottom: 50px;
+}
+
